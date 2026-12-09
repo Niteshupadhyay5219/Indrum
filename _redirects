@@ -1,0 +1,9 @@
+/shop /shop.html 301
+/gifts /gifts.html 301
+/story /story.html 301
+/contact /contact.html 301
+/wholesale /wholesale.html 301
+/.env /404.html 404!
+/.env.example /404.html 404!
+/netlify/* /404.html 404!
+/google-sheets-orders.gs /404.html 404!

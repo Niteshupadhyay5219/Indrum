@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /price-editor.html
+Sitemap: https://indrum.co.in/sitemap.xml

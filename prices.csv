@@ -1,0 +1,6 @@
+product_id,pack_size,price_inr,mrp_inr,availability
+almonds,250 g,279,399,in_stock
+cashews,250 g,289,410,in_stock
+raisins,250 g,169,189,in_stock
+walnuts,250 g,329,359,enquiry
+pistachios,250 g,469,619,out_of_stock
